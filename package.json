@@ -1,0 +1,15 @@
+{
+  "name": "new-weather-app",
+  "version": "1.0.0",
+  "description": "Minimalist weather dashboard with AI-powered briefings",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "openai": "^4.20.0",
+    "node-fetch": "^2.7.0"
+  }
+}
